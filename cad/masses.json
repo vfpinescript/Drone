@@ -1,0 +1,170 @@
+{
+ "hub_half": {
+  "mass": 27.968752359285933,
+  "qty": 2,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "motor_mount": {
+  "mass": 5.561627658518223,
+  "qty": 4,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "spool_flange": {
+  "mass": 7.977080828778924,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "spool_truss_left": {
+  "mass": 2.631589268373525,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "spool_truss_right": {
+  "mass": 2.631579434938948,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "turret_upper_plate": {
+  "mass": 7.443229711448076,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "turret_lower_plate": {
+  "mass": 3.5788464306202568,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "pan_yoke": {
+  "mass": 12.54899494667522,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "roll_yoke": {
+  "mass": 12.208100000966452,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "body_shell": {
+  "mass": 18.63415021115757,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "battery_hatch": {
+  "mass": 6.713629846908979,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "tail_rim": {
+  "mass": 0.5727768064362493,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "avionics_tray": {
+  "mass": 8.303808234164876,
+  "qty": 1,
+  "valid": true,
+  "solids": 3,
+  "stl_watertight": true
+ },
+ "arm_cuff": {
+  "mass": 3.2176704355624737,
+  "qty": 4,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "fibre_guide": {
+  "mass": 2.1408519460452475,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "spool_core": {
+  "mass": 7.447296857435615,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "spool_cover_clear": {
+  "mass": 12.249821992236877,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "camera_pod_shell": {
+  "mass": 22.82740188875704,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "camera_pod_face": {
+  "mass": 1.782550430557615,
+  "qty": 1,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "arm_carbon": {
+  "mass": 15.439150148797216,
+  "qty": 4,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "arm_metal_option": {
+  "mass": 21.66298397886836,
+  "qty": 0,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "leg": {
+  "mass": 2.6100351766023997,
+  "qty": 4,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "rotor_ccw": {
+  "mass": 31.47596838991647,
+  "qty": 2,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ },
+ "rotor_cw": {
+  "mass": 31.47596838991645,
+  "qty": 2,
+  "valid": true,
+  "solids": 1,
+  "stl_watertight": true
+ }
+}

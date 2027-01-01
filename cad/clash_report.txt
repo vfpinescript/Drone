@@ -1,0 +1,9 @@
+CLASH Motor, front left                      Rotor, front left                      8.2 mm3
+CLASH Motor, rear left                       Rotor, rear left                       8.8 mm3
+CLASH Motor, rear right                      Rotor, rear right                      8.6 mm3
+CLASH Motor, front right                     Rotor, front right                     9.0 mm3
+CLASH Body shell                             Avionics tray                          16.3 mm3
+CLASH Body shell                             Battery, 4S1P Li-ion                   4684.1 mm3
+CLASH Converter cradle                       Media converter (fibre to Ethernet)    1.8 mm3
+CLASH Media converter (fibre to Ethernet)    Fibre plug, LC/UPC (blue)              2.1 mm3
+checked 68 components; 0 solids could not be meshed cleanly and were skipped

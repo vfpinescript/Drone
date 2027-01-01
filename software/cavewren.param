@@ -1,0 +1,55 @@
+# CaveWren - ArduPilot Copter 4.x STARTING parameters. Not flight-tested.
+# Load, then calibrate accel/compass/ESCs and autotune outdoors before any cave.
+FRAME_CLASS,1
+FRAME_TYPE,1
+# --- 16 inch slow rotors: soft filters (hover 1950 rpm = 32.5 Hz shaft, 97.6 Hz blade pass)
+INS_GYRO_FILTER,35
+ATC_RAT_RLL_FLTD,17
+ATC_RAT_PIT_FLTD,17
+ATC_RAT_RLL_FLTT,17
+ATC_RAT_PIT_FLTT,17
+MOT_THST_EXPO,0.7
+MOT_THST_HOVER,0.35
+ATC_ACCEL_R_MAX,60000
+ATC_ACCEL_P_MAX,60000
+# --- 4S Li-ion (not LiPo) pack; divider on the power board is 100k/10k = 11.0
+MOT_BAT_VOLT_MAX,16.8
+MOT_BAT_VOLT_MIN,11.2
+BATT_MONITOR,3
+BATT_VOLT_MULT,11.0
+BATT_LOW_VOLT,12.8
+BATT_CRT_VOLT,12.0
+# low = warning only (so it does not land mid-cave); critical = land now
+BATT_FS_LOW_ACT,0
+BATT_FS_CRT_ACT,1
+# --- fibre link loss: no ground heartbeat for 2 s -> LAND. Backup handset can take over.
+FS_GCS_ENABLE,5
+FS_GCS_TIMEOUT,2
+RC_OVERRIDE_TIME,1
+FS_THR_ENABLE,3
+FS_EKF_ACTION,1
+# --- hold position without GPS: optical flow + laser rangefinder facing down (MTF-01)
+FLOW_TYPE,5
+RNGFND1_TYPE,10
+RNGFND1_ORIENT,25
+EK3_SRC1_POSXY,0
+EK3_SRC1_VELXY,5
+EK3_SRC1_POSZ,1
+EK3_SRC1_VELZ,0
+EK3_SRC1_YAW,1
+# --- gentle flight: protects the fibre and keeps noise down
+LOIT_SPEED,400
+LOIT_ACC_MAX,200
+PILOT_SPEED_UP,150
+PILOT_SPEED_DN,100
+ANGLE_MAX,2000
+FENCE_ENABLE,1
+FENCE_TYPE,1
+FENCE_ALT_MAX,100
+# --- outdoors: switch (RC channel 6) to GNSS as position source; indoors stays on flow + range
+EK3_SRC2_POSXY,3
+EK3_SRC2_VELXY,3
+EK3_SRC2_POSZ,1
+EK3_SRC2_VELZ,3
+EK3_SRC2_YAW,1
+RC6_OPTION,90

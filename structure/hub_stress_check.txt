@@ -1,0 +1,6 @@
+net arm loads  roll: [5.8 5.8 3.9 3.9]  one-leg landing: [15.1 -2.  10.8 -2. ]
+v2 nodes 179925 hub els 66431 fixed nodes 305
+  all four arms, limit thrust    max 46 MPa at bolts, 46 MPa elsewhere @(-34,-12,-6.3), 99.9%=32, disp at r=117 0.25 mm
+  full roll command (relieved)   max 47 MPa at bolts, 47 MPa elsewhere @(12,35,-6.3), 99.9%=28, disp at r=117 0.30 mm
+  30 N one-leg landing           max 57 MPa at bolts, 57 MPa elsewhere @(34,-13,-6.3), 99.9%=41, disp at r=117 0.72 mm
+  torsion / prop strike          max 17 MPa at bolts, 17 MPa elsewhere @(13,69,-6.4), 99.9%=15, disp at r=117 0.05 mm

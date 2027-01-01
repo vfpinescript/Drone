@@ -1,0 +1,10 @@
+camera turret 193 g:  {'metal: turret plates + yokes': 35.8, 'pod shell': 24.6, '3 gimbal motors (est.)': 75, 'thermal camera': 10, 'night-vision camera (est.)': 10, 'infrared camera + lamp ring (est.)': 13, 'gimbal controller, USB hub, wiring (est.)': 15, 'dampers, standoffs, screws (est.)': 10}
+empty 1054 g
+payload 0: AUW 1054 rpm 1722 BPF 86 Hz P 73 W hover 47 min T/W 3.34 dBA@10m 33.4 | stock 15x5 36.9 dBA 74W, stock 16x5.4 36.0 dBA 71W max thrust/motor N 8.6 @3150 rpm
+payload 193: AUW 1247 rpm 1858 BPF 93 Hz P 91 W hover 38 min T/W 2.86 dBA@10m 34.9 | stock 15x5 38.7 dBA 91W, stock 16x5.4 37.6 dBA 88W max thrust/motor N 8.8 @3145 rpm
+payload 500: AUW 1554 rpm 2054 BPF 103 Hz P 123 W hover 28 min T/W 2.34 dBA@10m 36.9 | stock 15x5 41.1 dBA 122W, stock 16x5.4 39.9 dBA 118W max thrust/motor N 8.9 @3139 rpm
+moulded carbon root: centrifugal 78 N -> 4 MPa, bending 86 MPa (limit ~400)
+printed nylon-CF root: centrifugal 58 N -> 3 MPa, bending 86 MPa (limit ~50)
+carbon arm first bending 64 Hz, tip deflection at 13.3 N 0.86 mm
+printed metal arm first bending 49 Hz, tip deflection at 13.3 N 1.46 mm
+{'motors 4x MN4004 KV400': 212, 'battery 4S1P P50B incl. wrap/leads': 300, 'rotors': 125.9, 'prop clamps (est.)': 6, 'carbon arms': 61.8, 'legs + feet': 14.4, 'metal: hub': 55.9, 'metal: motor mounts': 22.2, 'metal: spool flange + truss': 13.2, 'body shell, hatch, rim, tray, cradle, cuffs': 51.1, 'spool core, cover, fibre guide': 21.8, '500 m fibre + pigtail': 25, 'media converter + SFP + plug (est.)': 34, 'video computer, no RJ45 (est.)': 14, 'flight controller': 10, '4-in-1 ESC': 14, 'power board': 12, 'GNSS + flow sensor': 10.5, 'backup receiver': 2, 'wiring + connectors': 32, 'fasteners': 16}

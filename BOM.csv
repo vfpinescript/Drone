@@ -1,0 +1,43 @@
+Item,Qty,Mass each g,Mass basis,Notes
+T-Motor/LIGPOWER MN4004 KV400,4,53,maker table,sold in pairs; KV300 pair listed at 145.90 USD
+Molicel INR-21700-P50B cell,4,71,maker datasheet (max),welded 4S1P pack with balance lead; 16 g wrap and leads
+ArduPilot H7 flight controller,1,10,estimate,needs 3 free UARTs
+4-in-1 ESC 20 A+ 4S,1,14,estimate,BLHeli_32 or AM32 with telemetry
+MicoAir MTF-01 flow + range sensor,1,4.5,maker,faces down; set to mav_apm
+Backup radio receiver,1,2,estimate,ELRS or similar
+Power board CaveWren V1,1,12,estimate,Gerbers in electronics/
+Rotor 16in three-blade (2 CW + 2 CCW),4,31.5,CAD,moulded carbon; start with stock T-Motor 16x5.4
+Hub half (AlSi10Mg),2,28.0,CAD,print flat
+Motor mount (AlSi10Mg),4,5.6,CAD,verify motor bolt pattern first
+Spool flange (AlSi10Mg),1,8.0,CAD,
+Spool truss left + right (AlSi10Mg),2,2.6,CAD,
+Turret upper plate (AlSi10Mg),1,7.4,CAD,
+Turret lower plate (AlSi10Mg),1,3.6,CAD,
+Pan yoke (AlSi10Mg),1,12.5,CAD,
+Roll yoke (AlSi10Mg),1,12.2,CAD,
+Body shell (nylon),1,18.6,CAD,0.8 mm wall
+Battery hatch (nylon),1,6.7,CAD,
+Avionics tray (nylon),1,8.3,CAD,
+Arm cuff (nylon),4,3.2,CAD,
+Spool core (nylon),1,7.4,CAD,
+Spool cover (clear PETG/PC),1,12.2,CAD,
+Fibre bend guide (nylon),1,2.1,CAD,
+Camera pod shell (nylon),1,22.8,CAD,
+Camera pod face (nylon),1,1.8,CAD,
+Carbon tube 12/10 x 288 mm,4,15.4,CAD,roll-wrapped
+Carbon tube 5/3 x 134 mm,4,2.6,CAD,legs
+G.657.A2 fibre 0.25 mm x 500 m,1,24,47 g/km from a reel listing,bare drone-type fibre
+LC/UPC single-mode pigtail 0.9 mm + splice sleeve,2,1,estimate,one for each end; needs fusion splicing
+SFP BiDi LC single-mode module pair (1310/1550 + 1550/1310),1,18,estimate (air unit),must be a matched pair
+SFP-to-Ethernet converter board 5 V,2,15,estimate (air unit),one in the drone and one on the ground
+Radxa ZERO 3E,1,14,estimate without RJ45,65 x 30 mm
+Thermal core 256x192 USB 9 mm lens,1,10,listing says under 10 g,21 mm square class
+IMX462 MIPI camera 24x25 mm M12,1,10,estimate,night vision; confirm a Radxa driver exists
+IMX462 USB camera without IR-cut + 850 nm band-pass filter,1,10,estimate,infrared
+850 nm LED ring (8 LEDs),1,3,estimate,
+Small gimbal motor,3,24,listing,2204 class; hollow shaft
+Three-axis gimbal controller,1,8,estimate,
+Mini USB hub,1,3,estimate,
+GNSS receiver + compass,1,6,estimate,outdoor use only
+Wiring and connectors,1,32,estimate,XT30 main lead
+Screws; standoffs; dampers; feet,1,30,estimate,
