@@ -1,0 +1,76 @@
+{
+ "mass_budget_g": {
+  "motors 4x MN4004 KV400": 212,
+  "battery 4S1P P50B incl. wrap/leads": 300,
+  "rotors": 125.9,
+  "prop clamps (est.)": 6,
+  "carbon arms": 61.8,
+  "legs + feet": 14.4,
+  "metal: hub": 55.9,
+  "metal: motor mounts": 22.2,
+  "metal: spool flange + truss": 13.2,
+  "body shell, hatch, rim, tray, cradle, cuffs": 51.1,
+  "spool core, cover, fibre guide": 21.8,
+  "500 m fibre + pigtail": 25,
+  "media converter + SFP + plug (est.)": 34,
+  "video computer, no RJ45 (est.)": 14,
+  "flight controller": 10,
+  "4-in-1 ESC": 14,
+  "power board": 12,
+  "GNSS + flow sensor": 10.5,
+  "backup receiver": 2,
+  "wiring + connectors": 32,
+  "fasteners": 16
+ },
+ "empty_g": 1053.9578973826358,
+ "turret_g": 193.38912340902465,
+ "turret_budget_g": {
+  "metal: turret plates + yokes": 35.8,
+  "pod shell": 24.6,
+  "3 gimbal motors (est.)": 75,
+  "thermal camera": 10,
+  "night-vision camera (est.)": 10,
+  "infrared camera + lamp ring (est.)": 13,
+  "gimbal controller, USB hub, wiring (est.)": 15,
+  "dampers, standoffs, screws (est.)": 10
+ },
+ "0": {
+  "auw": 1053.9578973826358,
+  "rpm": 1722.2340056081032,
+  "power_W": 73.27127381158449,
+  "hover_min": 47.16718872510705,
+  "tw": 3.344862274787257,
+  "dBA_10m": 33.39073430964153,
+  "max_rpm": 3149.7876824512814,
+  "stock": {
+   "stock 15x5": 36.923686273435216,
+   "stock 16x5.4": 35.96101172332
+  }
+ },
+ "193": {
+  "auw": 1246.9578973826358,
+  "rpm": 1858.114868945734,
+  "power_W": 91.30596963644682,
+  "hover_min": 37.85075624037248,
+  "tw": 2.86485183886747,
+  "dBA_10m": 34.85840920063784,
+  "max_rpm": 3145.021667951136,
+  "stock": {
+   "stock 15x5": 38.651537227213005,
+   "stock 16x5.4": 37.58926171040572
+  }
+ },
+ "500": {
+  "auw": 1553.9578973826358,
+  "rpm": 2053.9991906509636,
+  "power_W": 123.09277569560396,
+  "hover_min": 28.076383690837716,
+  "tw": 2.3357627658199425,
+  "dBA_10m": 36.897450191589684,
+  "max_rpm": 3139.168542618547,
+  "stock": {
+   "stock 15x5": 41.121408918020066,
+   "stock 16x5.4": 39.889335754879305
+  }
+ }
+}

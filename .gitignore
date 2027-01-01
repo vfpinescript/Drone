@@ -1,0 +1,9 @@
+cad/build/
+__pycache__/
+*.FCBak
+*.so
+*.frd
+*.dat
+*.12d
+*.sta
+*.cvg

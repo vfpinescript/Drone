@@ -1,0 +1,1 @@
+motor mount: nodes 25831 fixed 1440 loaded 349 max 14 MPa, 99.9% 9, disp 0.005 mm
